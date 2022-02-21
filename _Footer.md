@@ -1,1 +1,0 @@
-[Tutorial homepage](https://github.com/LHYi/tutorial/wiki)
