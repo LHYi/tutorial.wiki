@@ -1,6 +1,3 @@
-# Introduction
-This page will introduce some basic knowledge that is essential to understanding the other parts of the tutorial.
-
 # What is a blockchain?
 
 What is a blockchain? This might be the first problem one may want to know when it comes to blockchain. The word "blockchain", can be easily interpreted as "a chain of blocks". But what are blocks? Why and how are they chained together?
