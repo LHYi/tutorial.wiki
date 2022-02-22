@@ -10,9 +10,13 @@ Blocks are a set of information, which is organized in order. Each block usually
 
 Here is a definition from [Wikipedia](https://en.wikipedia.org/wiki/Blockchain): A blockchain is a growing list of records, called blocks, that are linked together using cryptography. Generally speaking, a blockchain is an immutable transaction ledger, which is specially organized and maintained by a group of distributedly-networked peer nodes.
 
+# What is mining?
+
 ## Distributed consensus
 
 Since the blockchain is stored by distributedly-networked peer nodes, it is important that most of the nodes agree with the same contents of the existing blockchain and maintained an identical copy. It is also of vital importance to decide the content of a newly published block. The nodes compete for the right to publish a new block, which is known as mining. Such a process is called mining because the node that published a new block can get a certain amount of Bitcoin as a reward. This is the only way that a Bitcoin can be generated, thus appealing to the miners. Due to the unique characteristics of the hash function, the mining process, i.e., finding a hash value that falls within a pre-specified range, can only be accomplished by repeatedly calculating the hash value of different **nonce** values. As there is no shortcut, this found nonce is regarded as proof of work. Such a process is simple but consumes a lot of energy and computational power.
+
+# Benifits from Hash functions
 
 ## Hash function
 
@@ -47,7 +51,7 @@ The light node is easy to deploy and use, while it requires assistance from a fu
 
 As shown in the above figure, the transaction **tx** highlighted in yellow is the target transaction to be verified. The hash values in red are the values obtained from the full node. The light node calculates the hash value of the target transaction, then stacks it with the hash value of the next transaction (from the full node), and then calculates the hash value of the stacked hash values. Such a process forms a so-called Merkle tree and it will finally reach a single hash value called the Merkle root. The Merkle root is part of the block header, which is stored in the light node. Thus, the calculated value and the stored value can be compared to check whether the target transaction exists in the blockchain. This verification process is called the Merkle proof.
 
-## Types of blockchain
+# Types of blockchain
 
 There are mainly four [types of blockchain](https://en.wikipedia.org/wiki/Blockchain#Types).
 
