@@ -60,11 +60,15 @@ Virtually, existing blockchain technologies follow an order-execute architecture
 
 Such architecture requires the smart contract to be deterministic. Thus, many blockchain platforms require the smart contract to be written in a domain-specific language, which significantly hinders the widespread of blockchains.
 
-A new execute-order-validate architecture is developed by Hyperledger Fabric.
+A new [execute-order-validate architecture](https://hyperledger-fabric.readthedocs.io/en/latest/whatis.html#a-new-approach) is developed by Hyperledger Fabric.
 
 * Some peer node (according to the endorsement policy) executes a transaction and check its correctness, thereby endorsing it
 * Orderer node order transactions via a (pluggable) consensus protocol
 * All peer nodes validate transactions against an application-specific endorsement policy before committing them to the ledger
 
 The key to realizing this architecture is an application-specific endorsement policy specifying which peer nodes, or how many of them, need to vouch for the correct execution of a given smart contract. This first phase also eliminates any non-determinism, as inconsistent results can be filtered out before ordering.
+
+### [Pluggable Consensus](https://hyperledger-fabric.readthedocs.io/en/latest/whatis.html#pluggable-consensus)
+
+The ordering of transactions is delegated to a modular component for consensus that is logically decoupled from the peers that execute transactions and maintain the ledger. Specifically, the ordering service. Since consensus is modular, its implementation can be tailored to the trust assumption of a particular deployment or solution. This modular architecture allows the platform to rely on well-established toolkits for CFT (crash fault-tolerant) or BFT (byzantine fault-tolerant) ordering.
 
