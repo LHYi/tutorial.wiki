@@ -39,11 +39,32 @@ At a high level, Fabric is comprised of the following modular components:
 
 ### [Permissioned blockchain](https://hyperledger-fabric.readthedocs.io/en/latest/whatis.html#permissioned-vs-permissionless-blockchains)
 
-Hyperledger Fabric is a permissioned blockchain that is operated amongst a group of known, identified, and even vetted participants. Thus, even though the participants might not fully trust each other, a certain degree of trust can be reached. By relying on the identities of the participants, a permissioned blockchain can use more traditional crash fault tolerant (CFT) or byzantine fault tolerant (BFT) consensus protocols that do not require costly mining.
+Hyperledger Fabric is a permissioned blockchain that is operated amongst a group of known, identified, and even vetted participants. Thus, even though the participants might not fully trust each other, a certain degree of trust can be reached. By relying on the identities of the participants, a permissioned blockchain can use more traditional crash fault-tolerant (CFT) or byzantine fault-tolerant (BFT) consensus protocols that do not require costly mining.
 
 Another benefit brought by the known identity is the decrease of the risk level. The malicious modifications of the blockchain network (smart contract, network configuration, etc.) are recorded on the blockchain and can be traced back to the guilty parties.
 
 ### [Smart Contracts](https://hyperledger-fabric.readthedocs.io/en/latest/whatis.html#smart-contracts)
 
 A smart contract is the business logic of a blockchain, which is agreed upon and trusted by the peers in the network. "Chaincode" is another term that is frequently used in Fabric, which refers to a set of smart contracts that are installed for one blockchain. In many cases, one blockchain only has one smart contract deployed for it, thereby the term "chaincode" can be regarded as equivalent to the term "smart contract".
+
+There are three key points that apply to smart contracts, especially when applied to a platform:
+
+* many smart contracts run concurrently in the network,
+* they may be deployed dynamically (in many cases by anyone), and
+* application code should be treated as untrusted, potentially even malicious.
+
+Virtually, existing blockchain technologies follow an order-execute architecture.
+
+* The consensus protocol validates and orders transactions then propagates them to all peer nodes
+* Each peer then executes the transactions sequentially
+
+Such architecture requires the smart contract to be deterministic. Thus, many blockchain platforms require the smart contract to be written in a domain-specific language, which significantly hinders the widespread of blockchains.
+
+A new execute-order-validate architecture is developed by Hyperledger Fabric.
+
+* Some peer node (according to the endorsement policy) executes a transaction and check its correctness, thereby endorsing it
+* Orderer node order transactions via a (pluggable) consensus protocol
+* All peer nodes validate transactions against an application-specific endorsement policy before committing them to the ledger
+
+The key to realizing this architecture is an application-specific endorsement policy specifying which peer nodes, or how many of them, need to vouch for the correct execution of a given smart contract. This first phase also eliminates any non-determinism, as inconsistent results can be filtered out before ordering.
 
