@@ -62,6 +62,14 @@ There are mainly four [types of blockchain](https://en.wikipedia.org/wiki/Blockc
 
 It is worth mentioning that public blockchains are more secure than private blockchains from the perspective of distributed systems. This is because there are more nodes to validate the transactions in a public blockchain network and it is more difficult for the dishonest nodes to collude. The existence of a central authority also makes the permissioned blockchains more prone to traditional hacking vulnerabilities. However, pros come with cons. The efficiency (mainly referring to the throughput) of the public blockchain networks is usually lower. Furthermore, in many scenarios, the identity of the participants of a transaction must be known by other entities. For example, when applying blockchain technology in the power system to record the greenhouse gas emission or electricity generation of an entity, the identity of the entity should be known by the transmission/distribution system operator. Otherwise, the anonymous operation might threaten the safety of the power system.
 
-To be implemented in power systems, the blockchain platform will face the following requirements:
+To be implemented in power systems, the blockchain platform might face the following requirements:
 
-* Identifiable participants: 
+* Identifiable participants
+* Permissioned network
+* High transaction throughput
+* Low transaction confirmation time
+* Data privacy
+
+;testing the comment
+
+The first two requirements mainly come from the security concern of the power system. The other requirements are case dependent
