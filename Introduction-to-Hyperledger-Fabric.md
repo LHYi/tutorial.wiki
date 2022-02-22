@@ -45,4 +45,5 @@ Another benefit brought by the known identity is the decrease of the risk level.
 
 ### [Smart Contracts](https://hyperledger-fabric.readthedocs.io/en/latest/whatis.html#smart-contracts)
 
-A smart contract is the business logic of a blockchain, which is agreed and trusted by the peers in the network. There is another term that is 
+A smart contract is the business logic of a blockchain, which is agreed upon and trusted by the peers in the network. "Chaincode" is another term that is frequently used in Fabric, which refers to a set of smart contracts that are installed for one blockchain. In many cases, one blockchain only has one smart contract deployed for it, thereby the term "chaincode" can be regarded as equivalent to the term "smart contract".
+
