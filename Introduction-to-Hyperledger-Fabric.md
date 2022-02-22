@@ -39,3 +39,10 @@ At a high level, Fabric is comprised of the following modular components:
 
 ### [Permissioned blockchain](https://hyperledger-fabric.readthedocs.io/en/latest/whatis.html#permissioned-vs-permissionless-blockchains)
 
+Hyperledger Fabric is a permissioned blockchain that is operated amongst a group of known, identified, and even vetted participants. Thus, even though the participants might not fully trust each other, a certain degree of trust can be reached. By relying on the identities of the participants, a permissioned blockchain can use more traditional crash fault tolerant (CFT) or byzantine fault tolerant (BFT) consensus protocols that do not require costly mining.
+
+Another benefit brought by the known identity is the decrease of the risk level. The malicious modifications of the blockchain network (smart contract, network configuration, etc.) are recorded on the blockchain and can be traced back to the guilty parties.
+
+### [Smart Contracts](https://hyperledger-fabric.readthedocs.io/en/latest/whatis.html#smart-contracts)
+
+A smart contract is the business logic of a blockchain, which is agreed and trusted by the peers in the network. There is another term that is 
