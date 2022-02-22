@@ -17,5 +17,25 @@ The first two requirements mainly come from the security concern of the power sy
 
 ## Hyperledger Fabric
 
-Although some permissionless blockchains have been adopted to satisfy the abovementioned requirements, Hyperledger Fabric is a blockchain platform designed for use in such context.
+Although some permissionless blockchains have been adopted to satisfy the abovementioned requirements, Hyperledger Fabric is a blockchain platform designed for use in such context. Some of the advantages of Hyperledger Fabric are summarized below.
+
+* Modular and configurable
+* Support smart contracts written with the general-purpose programming languages
+* Permissioned, which allows the participants that might not fully trust each other to trade under a governance model
+* Pluggable consensus protocols, which can be flexibly customized according to the use cases
+* Do not rely on a native cryptocurrency and avoid the mining process. Thus the cost is almost the same as implementing other distributed systems
+* Privacy and confidentiality
+
+### [Modularity](https://hyperledger-fabric.readthedocs.io/en/latest/whatis.html#modularity)
+
+At a high level, Fabric is comprised of the following modular components:
+
+* A pluggable ordering service establishes consensus on the order of transactions and then broadcasts blocks to peers.
+* A pluggable membership service provider is responsible for associating entities in the network with cryptographic identities.
+* An optional peer-to-peer gossip service disseminates blocks outputted by ordering service to other peers.
+* Smart contracts (“chaincode”) run within a container environment (e.g. Docker) for isolation. They can be written in standard programming languages but do not have direct access to the ledger state.
+* The ledger can be configured to support a variety of DBMSs.
+* A pluggable endorsement and validation policy enforcement that can be independently configured per application.
+
+### [Permissioned blockchain](https://hyperledger-fabric.readthedocs.io/en/latest/whatis.html#permissioned-vs-permissionless-blockchains)
 
