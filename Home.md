@@ -9,3 +9,9 @@ Welcome to the tutorial wiki!
 [4. Hyperledger Fabric Blockchain model](https://github.com/LHYi/tutorial/wiki/4.-Hyperledger-Fabric-Blockchain-model)
 
 [5. Sample scenario VPP response credit](https://github.com/LHYi/tutorial/wiki/5.-Sample-scenario---VPP-response-credit)
+
+[6. Coding a smart contract](https://github.com/LHYi/tutorial/wiki/6.-Coding-a-smart-contract)
+
+[7. Coding an application](https://github.com/LHYi/tutorial/wiki/7.-Coding-an-application)
+
+[8. Using Hyperledger Explorer for visualization](https://github.com/LHYi/tutorial/wiki/8.-Using-Hyperledger-Explorer-for-visualization)
