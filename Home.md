@@ -16,4 +16,4 @@ Welcome to the tutorial wiki!
 
 [8. Using Hyperledger Explorer for visualization](https://github.com/LHYi/tutorial/wiki/8.-Using-Hyperledger-Explorer-for-visualization)
 
-[9.-Troubleshooting](https://github.com/LHYi/tutorial/wiki/9.-Troubleshooting)
+[9. Troubleshooting](https://github.com/LHYi/tutorial/wiki/9.-Troubleshooting)
